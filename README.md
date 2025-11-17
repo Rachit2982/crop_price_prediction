@@ -38,4 +38,7 @@ $ python app.py
 ## Video Demonstration
 [ApnaAnaaj](https://youtu.be/UahZf4VaCTE)
 
-
+Made by :
+Rachit saxena -- training model
+Naitik sharma -- flask
+Yash gupta -- templates
